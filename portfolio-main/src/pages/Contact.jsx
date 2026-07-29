@@ -11,22 +11,31 @@ function Contact() {
 
         <div className="contact-item">
           <FaEnvelope />
-          <span>your@email.com</span>
+          <span>suhanichadha017@gmail.com</span>
         </div>
 
         <div className="contact-item">
           <FaPhone />
-          <span>+91-XXXXXXXXXX</span>
+          <span>+91-7252061122</span>
         </div>
 
         <div className="social">
-          <a href="https://www.linkedin.com/feed/" target="_blank" className="social-btn">
-            <FaLinkedin /> LinkedIn
-          </a>
-
-          <a href="https://github.com/" target="_blank" className="social-btn">
-            <FaGithub /> GitHub
-          </a>
+  <a 
+    href="https://www.linkedin.com/in/suhani-chadha-790825338/" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    className="social-btn"
+  >
+    <FaLinkedin /> LinkedIn
+  </a>
+<a 
+  href="https://github.com/suhani2603" 
+  target="_blank" 
+  rel="noopener noreferrer"
+  className="social-btn"
+>
+  <FaGithub /> GitHub
+</a>
         </div>
 
       </div>

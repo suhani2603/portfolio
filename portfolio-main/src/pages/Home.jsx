@@ -1,11 +1,9 @@
 import "./Home.css";
-import { 
-  FaChalkboardTeacher,
+import {
+  FaBriefcase,
   FaBookOpen,
   FaLaptopCode,
-  FaBrain,
-  FaCogs,
-  FaTrophy 
+  FaChartLine,
 } from "react-icons/fa";
 
 import profile from "../assets/images/suhani.jpeg";
@@ -19,52 +17,73 @@ function Home() {
         <img className="profile-img" src={profile} alt="Profile" />
 
         <h1>Suhani Chadha</h1>
-        <h3>B.Tech CSE Student | Frontend Developer</h3>
+        <h3>B.Tech CSE (3rd Year) | Full Stack Developer | Data Analyst</h3>
 
         <p className="tagline">
-          Passionate about building responsive and user-friendly web applications 
-          using HTML, CSS, JavaScript and React. Currently exploring full stack development.
+           Passionate about building scalable web applications and leveraging data
+           analytics to solve real-world business challenges. Experienced in React,
+          Python, SQL, and Excel, with hands-on industry experience through my
+        internship at Hyperpure (Zomato).
         </p>
       </div>
 
       {/* EXPERIENCE SECTION */}
       <div className="experience-section">
 
-        <h2 className="section-title">My Skills & Learning</h2>
+        <h2 className="section-title">Professional Profile</h2>
 
         <div className="cards-grid">
 
+          {/* Education */}
           <div className="exp-card">
             <h3>
               <FaBookOpen style={{ marginRight: "8px" }} />
               Education
             </h3>
-            <p>B.Tech in Computer Science Engineering (2nd Year)</p>
+            <p>
+              <strong>B.Tech Computer Science Engineering</strong>
+              <br />
+              University of Petroleum & Energy Studies (UPES)
+              <br />
+              3rd Year 
+            </p>
           </div>
 
+          {/* Skills */}
           <div className="exp-card">
             <h3>
               <FaLaptopCode style={{ marginRight: "8px" }} />
-              Skills
+              Technical Skills
             </h3>
+
             <ul>
-              <li>HTML, CSS, JavaScript</li>
-              <li>React Basics</li>
-              <li>Java & Python</li>
+              <li>HTML5, CSS3, JavaScript</li>
+              <li>React.js</li>
+              <li>Python & SQL</li>
+              <li>Excel & Data Analysis</li>
               <li>Git & GitHub</li>
             </ul>
           </div>
 
+          {/* Experience */}
           <div className="exp-card highlight">
             <h3>
-              <FaBrain style={{ marginRight: "8px" }} />
-              Projects
+              <FaBriefcase style={{ marginRight: "8px" }} />
+              Experience
             </h3>
-            <br/>
+
             <p>
-              Built projects like Calculator App, Movie Ticket Booking App, 
-              and Password Strength Checker as part of academic learning.
+              <strong>Business Operations & Data Analysis Intern</strong>
+              <br />
+              Hyperpure (Zomato)
             </p>
+
+            <ul>
+              <li>Analyzed product catalogs and pricing data.</li>
+              <li>Worked on category, supplier, and city expansion strategies.</li>
+              <li>Performed customer segmentation and business analysis.</li>
+              <li>Prepared Excel-based reports and operational insights.</li>
+            </ul>
           </div>
 
         </div>
