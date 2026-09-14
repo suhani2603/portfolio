@@ -50,20 +50,29 @@ function Home() {
           </div>
 
           {/* Skills */}
-          <div className="exp-card">
-            <h3>
-              <FaLaptopCode style={{ marginRight: "8px" }} />
-              Technical Skills
-            </h3>
+<div className="exp-card">
+  <h3>
+    <FaLaptopCode style={{ marginRight: "8px" }} />
+    Technical Skills
+  </h3>
 
-            <ul>
-              <li>HTML5, CSS3, JavaScript</li>
-              <li>React.js</li>
-              <li>Python & SQL</li>
-              <li>Excel & Data Analysis</li>
-              <li>Git & GitHub</li>
-            </ul>
-          </div>
+  <ul>
+    <li>JavaScript</li>
+    <li>Python</li>
+    <li>Java</li>
+    <li>SQL</li>
+    <li>React.js</li>
+    <li>HTML5 & CSS3</li>
+    <li>Node.js & Express.js</li>
+    <li>REST APIs</li>
+    <li>Data Structures & Algorithms</li>
+    <li>Object-Oriented Programming</li>
+    <li>Pandas & NumPy</li>
+    <li>Excel & Data Visualization</li>
+    <li>Git & GitHub</li>
+    <li>VS Code & Postman</li>
+  </ul>
+</div>
 
           {/* Experience */}
           <div className="exp-card highlight">

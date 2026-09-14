@@ -1,124 +1,237 @@
 /* =========================
    PAGE LAYOUT
 ========================= */
+
 .about {
   min-height: 100vh;
+
   display: flex;
   justify-content: center;
   align-items: center;
 
-  padding: 40px 20px;
-  font-family: Arial;
-  color: white;
+  padding: 50px 20px;
+
+  font-family: Arial, sans-serif;
+
+  color: #3d2630;
+
+  box-sizing: border-box;
 }
 
+
 /* =========================
-   GLASS CARD
+   ABOUT CARD
 ========================= */
+
 .about-card {
   width: 100%;
   max-width: 750px;
 
-  padding: 30px;
+  padding: 35px;
 
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(12px);
+  background: #ffffff;
 
   border-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
 
-  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  border: 2px solid #e8a0b8;
+
+  box-shadow:
+    0 12px 35px rgba(126, 45, 73, 0.18);
 
   animation: fadeIn 0.8s ease;
+
   text-align: center;
+
+  box-sizing: border-box;
 }
 
-/* TITLE */
+
+/* =========================
+   TITLE
+========================= */
+
 .about-card h2 {
   font-size: 30px;
-  margin-bottom: 15px;
+
+  margin-bottom: 18px;
+
+  color: #9d174d;
 }
 
+
 /* =========================
-   DESCRIPTION TEXT
+   DESCRIPTION
 ========================= */
+
 .about-text {
   max-width: 650px;
+
   margin: auto;
+
   font-size: clamp(14px, 2vw, 18px);
-  line-height: 1.6;
-  color: #e6e6e6;
+
+  line-height: 1.7;
+
+  color: #4a3039;
 }
+
 
 /* =========================
-   GRID ITEMS
+   GRID
 ========================= */
+
 .about-grid {
-  margin-top: 25px;
+  margin-top: 30px;
 
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 15px;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 18px;
 }
+
+
+/* =========================
+   ABOUT ITEMS
+========================= */
 
 .about-item {
   display: flex;
+
   align-items: center;
+
   gap: 10px;
 
-  padding: 12px;
-  border-radius: 10px;
+  padding: 16px;
 
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
 
-  transition: 0.3s ease;
+  background: #f8d7e2;
+
+  border: 1px solid #e5a1b7;
+
+  color: #4a3039;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
 }
+
 
 .about-item:hover {
-  transform: translateY(-4px);
-  background: rgba(0, 198, 255, 0.15);
+  transform: translateY(-5px);
+
+  background: #f3bfd0;
+
+  box-shadow:
+    0 8px 20px rgba(157, 23, 77, 0.18);
 }
+
 
 /* =========================
    TAGS
 ========================= */
+
 .about-tags {
-  margin-top: 25px;
+  margin-top: 30px;
 
   display: flex;
+
   justify-content: center;
+
   flex-wrap: wrap;
-  gap: 10px;
+
+  gap: 12px;
 }
 
+
 .about-tags span {
-  padding: 6px 12px;
+  padding: 8px 15px;
+
   border-radius: 20px;
 
   font-size: 13px;
 
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 600;
 
-  transition: 0.3s;
+  color: #831843;
+
+  background: #f8d7e2;
+
+  border: 1px solid #e5a1b7;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
 }
+
 
 .about-tags span:hover {
-  background: #00c6ff;
+  background: #be185d;
+
+  color: #ffffff;
+
   transform: scale(1.05);
 }
+
 
 /* =========================
    ANIMATION
 ========================= */
+
 @keyframes fadeIn {
   from {
     opacity: 0;
+
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
+
     transform: translateY(0);
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .about {
+    padding: 30px 15px;
+  }
+
+  .about-card {
+    padding: 25px 20px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .about-card {
+    padding: 22px 15px;
+  }
+
+  .about-card h2 {
+    font-size: 26px;
+  }
+
+  .about-text {
+    font-size: 14px;
+  }
+
+  .about-item {
+    padding: 13px;
   }
 }

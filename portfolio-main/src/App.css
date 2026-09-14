@@ -1,3 +1,7 @@
+/* =========================
+   APP CONTAINER
+========================= */
+
 .app-container {
   min-height: 100vh;
   display: flex;
@@ -6,44 +10,188 @@
   overflow: hidden;
 }
 
-/* BACKGROUND MUST BE FIXED */
+
+/* =========================
+   BACKGROUND
+========================= */
+
 .bg-animation {
   position: fixed;
-  inset: 0; /* shorthand for top/left/right/bottom */
+  inset: 0;
 
   width: 100vw;
   height: 100vh;
 
   z-index: -1;
 
-  background: linear-gradient(-45deg, #0f2027, #4d8699, #558e7f, #1c1c1c);
-  background-size: 400% 400%;
+  background: linear-gradient(
+    135deg,
+    #f8d7e2 0%,
+    #fce4ec 50%,
+    #f3bfd0 100%
+  );
 
-  animation: gradientMove 12s ease infinite;
+  background-size: 200% 200%;
+
+  animation: pinkBackground 15s ease infinite;
 }
 
 
-@keyframes gradientMove {
+@keyframes pinkBackground {
   0% {
     background-position: 0% 50%;
   }
+
   50% {
     background-position: 100% 50%;
   }
+
   100% {
     background-position: 0% 50%;
   }
 }
 
-/* CONTENT ABOVE BACKGROUND */
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
 .main-content {
-  padding-top: 80px; /* adjust based on header height */
+  padding-top: 80px;
+
   position: relative;
+
   z-index: 1;
 }
 
-header,
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  position: relative;
+
+  z-index: 10;
+
+  background: #fff5f8 !important;
+
+  border-bottom: 2px solid #f3c1d2 !important;
+
+  box-shadow:
+    0 4px 15px rgba(157, 23, 77, 0.08);
+}
+
+
+/* =========================
+   HEADER NAVIGATION
+========================= */
+
+header a {
+  color: #831843 !important;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+
+header a:hover {
+  color: #be185d !important;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
 footer {
   position: relative;
-  z-index: 1;
+
+  z-index: 10;
+
+  background: #fff5f8 !important;
+
+  color: #831843;
+
+  padding: 25px;
+
+  text-align: center;
+
+  border-top: 2px solid #f3c1d2 !important;
+
+  box-shadow:
+    0 -4px 15px rgba(157, 23, 77, 0.08);
+}
+
+
+/* =========================
+   GENERAL
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   GENERAL TEXT
+========================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #831843;
+}
+
+
+p {
+  color: #4a3039;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+
+a {
+  transition: all 0.3s ease;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .main-content {
+    padding-top: 70px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .main-content {
+    padding-top: 60px;
+  }
+
 }
